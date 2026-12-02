@@ -2,12 +2,26 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#2f6b57">
     <title>كتاب عيون الأخبار - الجزء الثاني</title>
+
+    <!-- Decide performance mode BEFORE first paint (low-end phones, data saver, reduced motion) -->
+    <script>
+    (function () {
+        var d = document.documentElement, n = navigator, c = n.connection || {};
+        var lite = matchMedia("(prefers-reduced-motion: reduce)").matches ||
+                   (n.deviceMemory && n.deviceMemory <= 2) ||
+                   (n.hardwareConcurrency && n.hardwareConcurrency <= 2) ||
+                   c.saveData === true;
+        if (lite) d.classList.add("lite");
+    })();
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="../assets/images/uyoonname.png" fetchpriority="high">
 
     <!-- home.css still supplies your green leather background -->
     <link rel="stylesheet" href="../assets/css/home.css">
@@ -16,7 +30,7 @@
 </head>
 <body class="cover-page">
 
-    <!-- Atmosphere layers (decorative) -->
+    <!-- Atmosphere layers (decorative, GPU-composited) -->
     <div class="fx-light" aria-hidden="true"></div>
     <div class="fx-sweep" aria-hidden="true"></div>
     <canvas class="fx-dust" aria-hidden="true"></canvas>
@@ -26,7 +40,8 @@
 
     <header class="book-title">
         <div class="book-title__frame">
-            <img src="../assets/images/uyoonname.png" alt="كتاب عيون الأخبار وصحيح الآثار" class="book-title__img">
+            <img src="../assets/images/uyoonname.png" alt="كتاب عيون الأخبار وصحيح الآثار"
+                 class="book-title__img" decoding="async" fetchpriority="high">
         </div>
         <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
     </header>
@@ -34,32 +49,32 @@
     <main class="plaques" aria-label="أقسام الكتاب">
 
         <a href="hamish.html" class="plaque" style="--i:0">
-            <img src="../icons/hamish.png" alt="" class="plaque__icon">
+            <img src="../icons/hamish.png" alt="" class="plaque__icon" width="62" height="62" decoding="async">
             <span class="plaque__title">الهوامش</span>
         </a>
 
         <a href="maps.html" class="plaque" style="--i:1">
-            <img src="../icons/map.png" alt="" class="plaque__icon">
+            <img src="../icons/map.png" alt="" class="plaque__icon" width="62" height="62" decoding="async">
             <span class="plaque__title">الخرائط</span>
         </a>
 
         <a href="lawhaat.html" class="plaque" style="--i:2">
-            <img src="../icons/lawhaat.png" alt="" class="plaque__icon">
+            <img src="../icons/lawhaat.png" alt="" class="plaque__icon" width="62" height="62" decoding="async">
             <span class="plaque__title">اللوحات</span>
         </a>
 
         <a href="bookindex.html" class="plaque" style="--i:3">
-            <img src="../icons/fehrist.png" alt="" class="plaque__icon">
+            <img src="../icons/fehrist.png" alt="" class="plaque__icon" width="62" height="62" decoding="async">
             <span class="plaque__title">الفهرست</span>
         </a>
 
         <a href="U2Qasaid.html" class="plaque" style="--i:4">
-            <img src="../icons/poetry.png" alt="" class="plaque__icon">
+            <img src="../icons/poetry.png" alt="" class="plaque__icon" width="62" height="62" decoding="async">
             <span class="plaque__title">الأشعار</span>
         </a>
 
         <a href="U2DigitalMap.html" class="plaque" style="--i:5">
-            <img src="../icons/digitalMap.png" alt="" class="plaque__icon">
+            <img src="../icons/digitalMap.png" alt="" class="plaque__icon" width="62" height="62" decoding="async">
             <span class="plaque__title">الخريطة الرقمية</span>
         </a>
 
