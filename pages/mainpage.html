@@ -3,67 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> كتاب عيون الأخبار - الجزء الثاني </title>
+    <title>كتاب عيون الأخبار - الجزء الثاني</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="../assets/css/home.css">
+    <!-- home.css still supplies your green leather background -->
     <link rel="stylesheet" href="../assets/css/home.css">
-
-
     <link rel="stylesheet" href="../styles/mainpage.css">
     <script src="../scripts/mainpage.js" defer></script>
 </head>
-<body>
+<body class="cover-page">
+
+    <!-- Atmosphere layers (decorative) -->
+    <div class="fx-light" aria-hidden="true"></div>
+    <div class="fx-sweep" aria-hidden="true"></div>
+    <canvas class="fx-dust" aria-hidden="true"></canvas>
+    <div class="fx-ribbon" aria-hidden="true"></div>
 
     <div id="welcomeBadge"></div>
 
-    <section class="hero-banner">
-    <div class="banner-overlay">
-        <img src="../assets/images/uyoonname.png" alt="Website Logo" class="banner-logo">
-    </div>
-</section>
-
-    <div class="container">
-        <div class="nav-grid">
-
-            <a href="hamish.html" class="nav-card card-1">
-                <img src="../icons/hamish.png" alt="" class="hover-img">
-                <span class="card-title">الهوامش</span>
-            </a>
-
-            <a href="maps.html" class="nav-card card-2">
-                <img src="../icons/map.png" alt="" class="hover-img">
-                <span class="card-title">الخرائط</span>
-            </a>
-
-            <a href="lawhaat.html" class="nav-card card-3">
-                <img src="../icons/lawhaat.png" alt="" class="hover-img">
-                <span class="card-title">اللوحات</span>
-            </a>
-
-            <a href="bookindex.html" class="nav-card card-4">
-                <img src="../icons/fehrist.png" alt="" class="hover-img">
-                <span class="card-title">الفهرست</span>
-            </a>
-
-            <a href="U2Qasaid.html" class="nav-card card-5">
-                <img src="../icons/poetry.png" alt="" class="hover-img">
-                <span class="card-title">الأشعار</span>
-            </a>
-
-            <a href="U2DigitalMap.html" class="nav-card card-6">
-                <img src="../icons/digitalMap.png" alt="" class="hover-img">
-                <span class="card-title">الخريطة الرقمية</span>
-            </a>
-
+    <header class="book-title">
+        <div class="book-title__frame">
+            <img src="../assets/images/uyoonname.png" alt="كتاب عيون الأخبار وصحيح الآثار" class="book-title__img">
         </div>
-    </div>
-<button hidden="true" onclick="logout()">Logout</button>
+        <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+    </header>
 
+    <main class="plaques" aria-label="أقسام الكتاب">
 
+        <a href="hamish.html" class="plaque" style="--i:0">
+            <img src="../icons/hamish.png" alt="" class="plaque__icon">
+            <span class="plaque__title">الهوامش</span>
+        </a>
 
+        <a href="maps.html" class="plaque" style="--i:1">
+            <img src="../icons/map.png" alt="" class="plaque__icon">
+            <span class="plaque__title">الخرائط</span>
+        </a>
 
+        <a href="lawhaat.html" class="plaque" style="--i:2">
+            <img src="../icons/lawhaat.png" alt="" class="plaque__icon">
+            <span class="plaque__title">اللوحات</span>
+        </a>
+
+        <a href="bookindex.html" class="plaque" style="--i:3">
+            <img src="../icons/fehrist.png" alt="" class="plaque__icon">
+            <span class="plaque__title">الفهرست</span>
+        </a>
+
+        <a href="U2Qasaid.html" class="plaque" style="--i:4">
+            <img src="../icons/poetry.png" alt="" class="plaque__icon">
+            <span class="plaque__title">الأشعار</span>
+        </a>
+
+        <a href="U2DigitalMap.html" class="plaque" style="--i:5">
+            <img src="../icons/digitalMap.png" alt="" class="plaque__icon">
+            <span class="plaque__title">الخريطة الرقمية</span>
+        </a>
+
+    </main>
+
+    <button hidden onclick="logout()">Logout</button>
 </body>
 </html>
