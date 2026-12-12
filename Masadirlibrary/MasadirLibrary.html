@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>المصادر والمراجع حول وقعة الجمل</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="plaque"><h1>المصادر والمراجع حول وقعة الجمل</h1></div>
+  <nav class="tabs" id="tabs" role="tablist">
+    <button class="tab active" data-filter="all" role="tab">الكل <span class="n"></span></button>
+    <button class="tab" data-filter="المراجع" role="tab">المراجع <span class="n"></span></button>
+    <button class="tab" data-filter="المصادر" role="tab">المصادر <span class="n"></span></button>
+  </nav>
+</header>
+
+<main class="case" id="case"></main>
+
+<div class="veil" id="veil"></div>
+
+<aside class="panel" id="panel" aria-hidden="true">
+  <div class="ribbon" id="pRibbon"></div>
+  <button class="close" id="close" aria-label="إغلاق">×</button>
+  <div class="panel-in">
+    <img class="p-cover" id="pCover" alt="">
+    <h2 id="pTitle"></h2>
+    <p class="p-author" id="pAuthor"></p>
+    <a class="open" id="pOpen" href="#" target="_blank" rel="noopener">فتح الكتاب</a>
+  </div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
